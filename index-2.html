@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prisha Kapoor</title>
+<style>
+:root{color-scheme:light;--bg:#fbfcfd;--ink:#1d2433;--mute:#5b6578;--line:#d9dee8;--accent:#5a3d8a}
+@media (prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#161a24;--ink:#e8ebf2;--mute:#a4adc0;--line:#313849;--accent:#c0a6ee}}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,sans-serif}
+a{color:var(--accent)}
+nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 24px;display:flex;gap:22px;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--ink)}
+.wrap{max-width:1000px;margin:auto;padding:36px 24px;display:grid;grid-template-columns:220px 1fr;gap:48px}
+aside{position:sticky;top:80px;align-self:start;color:var(--mute)}
+.mono{width:120px;height:120px;border-radius:50%;background:var(--accent);color:var(--bg);display:grid;place-items:center;font:40px Georgia,serif}
+h1,h2,h3{font-family:Georgia,serif;line-height:1.25}
+h1{font-size:2.2rem;margin-top:0}
+h2{border-bottom:1px solid var(--line);padding-bottom:6px;margin-top:48px}
+h3{font-size:1.05rem;margin:22px 0 0}
+small{color:var(--mute);display:block}
+section{scroll-margin-top:70px}
+@media(max-width:700px){.wrap{grid-template-columns:1fr}aside{position:static}}
+</style>
+</head>
+<body>
+<nav><a href="#about">About</a><a href="#cv">CV</a><a href="#projects">Projects</a><a href="#publications">Publications</a></nav>
+<div class="wrap">
+<aside>
+  <img src="photo.jpeg" alt="Prisha Kapoor" width="160" height="160" style="border-radius:50%;display:block;object-fit:cover;object-position:50% 25%">
+  <h3>Prisha Kapoor</h3>
+  <p>People analytics student<br>London, UK</p>
+  <p><a href="mailto:prishakapoor2004@gmail.com">Email me</a></p>
+  <!-- Add your LinkedIn: <a href="https://www.linkedin.com/in/YOURNAME">LinkedIn</a> -->
+</aside>
+<main>
+<section id="about">
+  <h1>Hello</h1>
+  <p>I’m a Psychology graduate studying MSc People Analytics and Human Centric Management at UCL. I’m interested in how an understanding of people, backed by good data, can lead to better decisions at work.</p>
+  <p>I’m looking for graduate opportunities in HR, including people analytics, talent acquisition, workforce planning and learning and development.</p>
+  <h3>Skills</h3>
+  <p>HR reporting, recruitment, candidate assessment, workforce planning, Python, data analysis, qualitative research and stakeholder communication.</p>
+</section>
+
+<section id="cv">
+  <h2>CV</h2>
+  <h3>Business Consultant, Blackmont Consulting</h3><small>Dec 2026 to present</small>
+  <p>Training in problem scoping, research, analysis and client recommendations.</p>
+  <h3>HR Analyst, Healthy Jeena Seekho</h3><small>Jun 2025 to Aug 2026</small>
+  <p>Analysed HR and recruitment data, prepared reports and coordinated talent acquisition activity.</p>
+  <h3>Human Resources Intern, SML Isuzu Limited</h3><small>May to Jun 2024</small>
+  <p>Supported interviews, tracked vacancies and wrote job descriptions.</p>
+  <h3>MSc People Analytics and Human Centric Management, UCL</h3><small>2026 to 2027</small>
+  <h3>BSc (Hons) Psychology, Christ University, Bangalore</h3><small>2022 to 2025. CGPA 3.43/4.0, Meritorious Scholarship twice.</small>
+</section>
+
+<section id="projects">
+  <h2>Projects</h2>
+  <h3>Project Disha</h3><small>Project Leader, 2022 to 2023</small>
+  <p>Led environmental and community projects supporting 40+ village students and 50+ university support staff.</p>
+  <h3>Kaleido psychology fest</h3><small>Events Co-ordinator, Psynergy Psychology Association</small>
+  <p>Helped deliver a fest for 2,000+ attendees and headed a flagship departmental event.</p>
+  <!-- TO ADD AN ASSIGNMENT: upload the PDF into a folder called projects,
+       copy the three lines below to outside this comment and edit them.
+  <h3><a href="projects/my-file.pdf">Project title</a></h3>
+  <small>Module name, 2027. Tools: Python</small>
+  <p>The question, what you did and what you found.</p>
+  -->
+</section>
+
+<section id="publications">
+  <h2>Publications</h2>
+  <p><em>A Taste of Success: The Business behind the Global Beverage Icon</em> (book).</p>
+  <p>Four journal papers, on anxiety during Covid, superstition and free will, academic procrastination, and perceived social support.</p>
+</section>
+</main>
+</div>
+</body>
+</html>
